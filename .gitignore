@@ -1,0 +1,10 @@
+# Local WebHID exports and configuration backups
+incott-diagnostic*.json
+*.bin
+
+# Local development tools
+.codegraph/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
